@@ -36,3 +36,8 @@ payload:
     - DOMAIN-SUFFIX,claude.ai
     - DOMAIN-SUFFIX,claude.com
     - IP-CIDR,160.79.104.0/23
+
+    # others
+    - DOMAIN-SUFFIX,opencode.ai
+    - DOMAIN-SUFFIX,commandcode.ai
+    - DOMAIN-SUFFIX,openrouter.ai
